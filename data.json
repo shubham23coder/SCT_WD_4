@@ -1,0 +1,47 @@
+[
+  {
+    "id": "sample001",
+    "title": "Complete SkillCraft Task 04 — To-Do Web App",
+    "done": true,
+    "priority": "high",
+    "list": "Work",
+    "date": "2025-05-28T12:00",
+    "created": 1716883200000
+  },
+  {
+    "id": "sample002",
+    "title": "Push project to GitHub",
+    "done": false,
+    "priority": "high",
+    "list": "Work",
+    "date": "2025-05-30T18:00",
+    "created": 1716886800000
+  },
+  {
+    "id": "sample003",
+    "title": "Revise JavaScript DOM concepts",
+    "done": false,
+    "priority": "medium",
+    "list": "Study",
+    "date": "2025-05-30T10:00",
+    "created": 1716890400000
+  },
+  {
+    "id": "sample004",
+    "title": "Morning workout",
+    "done": true,
+    "priority": "low",
+    "list": "Health",
+    "date": "2025-05-28T07:00",
+    "created": 1716858000000
+  },
+  {
+    "id": "sample005",
+    "title": "Plan weekend trip",
+    "done": false,
+    "priority": "low",
+    "list": "Personal",
+    "date": "",
+    "created": 1716894000000
+  }
+]
